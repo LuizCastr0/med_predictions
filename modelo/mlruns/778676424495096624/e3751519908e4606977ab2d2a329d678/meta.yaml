@@ -1,0 +1,15 @@
+artifact_uri: /mlflow/artifacts/778676424495096624/e3751519908e4606977ab2d2a329d678/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '778676424495096624'
+lifecycle_stage: active
+run_id: e3751519908e4606977ab2d2a329d678
+run_name: zealous-colt-681
+run_uuid: e3751519908e4606977ab2d2a329d678
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1752315832393
+status: 1
+tags: []
+user_id: luizf

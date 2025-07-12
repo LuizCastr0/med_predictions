@@ -1,0 +1,15 @@
+artifact_uri: /mlflow/artifacts/765362078275802203/edab07800e11457a8976a6af8e51465f/artifacts
+end_time: 1752316905873
+entry_point_name: ''
+experiment_id: '765362078275802203'
+lifecycle_stage: active
+run_id: edab07800e11457a8976a6af8e51465f
+run_name: inquisitive-elk-36
+run_uuid: edab07800e11457a8976a6af8e51465f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1752316905297
+status: 4
+tags: []
+user_id: luizf

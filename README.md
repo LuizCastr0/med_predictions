@@ -46,7 +46,6 @@ A validação usa **TimeSeriesSplit** (5 folds) com `StandardScaler` ajustado de
 |---|---|---|
 | RandomForest (tuned) | 6767 | 0.90 |
 
-> Preencha com os valores obtidos ao rodar o notebook `03_modeling.ipynb`.
 
 ## Estrutura do projeto
 

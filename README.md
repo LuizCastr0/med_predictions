@@ -44,9 +44,7 @@ A validação usa **TimeSeriesSplit** (5 folds) com `StandardScaler` ajustado de
 
 | Modelo | MAE | R² |
 |---|---|---|
-| Baseline (lag1) | — | — |
-| Ridge | — | — |
-| RandomForest (tuned) | — | — |
+| RandomForest (tuned) | 6767 | 0.90 |
 
 > Preencha com os valores obtidos ao rodar o notebook `03_modeling.ipynb`.
 
